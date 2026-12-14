@@ -68,7 +68,7 @@
       bar.append(title, copy, close);
       const body = d.createElement('div');
       body.className = 'nsp-fill-body';
-      body.style.cssText = 'overflow:auto;padding:8px 10px;white-space:pre-wrap;word-break:break-all;user-select:text;';
+      body.style.cssText = 'overflow:auto;padding:8px 10px;white-space:pre-wrap;overflow-wrap:anywhere;user-select:text;';
       p.append(bar, body);
       d.body.append(p);
     }
